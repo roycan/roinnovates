@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CARS-SSR - case study - RoiInnovates</title>
+<meta name="description" content="Case study: CARS-SSR, a school risk-screening and student-support system with structured digital screening, bilingual assessments, prescribed scoring rules and role-based guidance workflows. A screening and guidance-support tool, not a diagnostic system.">
+<link rel="stylesheet" href="../../css/bulma.min.css">
+<link rel="stylesheet" href="../../css/roinnovates.css">
+<!-- =====================================================================
+     Brand, favicon and social sharing
+     ---------------------------------------------------------------------
+     Asset references below are RELATIVE so the site works identically from
+     a GitHub Pages project subpath (/repo/) and from a custom-domain root.
+
+     Canonical / og:url / og:image MUST be absolute (social crawlers do not
+     resolve relative image URLs). No public origin exists yet — this
+     workspace is not even a git repository — so they use the reserved,
+     guaranteed-non-resolving placeholder host https://example.invalid/
+     (RFC 2606). Before deployment, replace EVERY occurrence of
+     https://example.invalid/ across all five pages with the real origin.
+     ===================================================================== -->
+<link rel="icon" href="../../assets/favicon/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../assets/favicon/favicon-32x32.png" sizes="32x32">
+<link rel="icon" href="../../assets/favicon/favicon-16x16.png" sizes="16x16">
+<link rel="apple-touch-icon" sizes="180x180" href="../../assets/favicon/apple-touch-icon.png">
+<meta name="theme-color" content="#0D2B45">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://example.invalid/projects/cars-ssr/">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="RoiInnovates">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="CARS-SSR — RoiInnovates">
+<meta property="og:description" content="Case study: CARS-SSR, a school risk-screening and student-support system with structured digital screening, bilingual assessments, prescribed scoring rules and role-based guidance workflows. A screening and guidance-support tool, not a diagnostic system.">
+<meta property="og:url" content="https://example.invalid/projects/cars-ssr/">
+<meta property="og:image" content="https://example.invalid/assets/og/roiinnovates-og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:alt" content="RoiInnovates brand card: the name RoiInnovates, the line Practical Digital Innovation for Education, and the message Build for people. Engineer for the long run.">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="CARS-SSR — RoiInnovates">
+<meta name="twitter:description" content="Case study: CARS-SSR, a school risk-screening and student-support system with structured digital screening, bilingual assessments, prescribed scoring rules and role-based guidance workflows. A screening and guidance-support tool, not a diagnostic system.">
+<meta name="twitter:image" content="https://example.invalid/assets/og/roiinnovates-og.png">
+<meta name="twitter:image:alt" content="RoiInnovates brand card: the name RoiInnovates, the line Practical Digital Innovation for Education, and the message Build for people. Engineer for the long run.">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header" data-od-id="site-header">
+  <div class="site-header__bar shell">
+    <a class="wordmark" href="../../index.html" data-od-id="wordmark">RoiInnovates</a>
+    <input type="checkbox" id="nav-toggle" class="nav-toggle">
+    <label class="nav-toggle__label" for="nav-toggle">Menu</label>
+    <nav class="site-nav" aria-label="Primary" data-od-id="nav-primary">
+      <ul class="site-nav__list">
+        <li><a href="../../index.html">Home</a></li>
+        <li><a href="../../projects/scihigh-lite-lms/">SciHigh Lite</a></li>
+        <li><a href="../../projects/cars-ssr/" aria-current="page">CARS-SSR</a></li>
+        <li><a href="../../projects/arubactrl/">ArubaCTRL</a></li>
+        <li><a href="../../about/">About</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- Case-study header -->
+  <section class="case-head shell" data-od-id="case-head" aria-labelledby="case-title">
+    <p class="caps">Case study</p>
+    <h1 class="case-head__title" id="case-title">CARS-SSR</h1>
+    <p class="lede case-head__lede">Structured digital screening and guidance support: bilingual assessments scored by prescribed rules, with records organised by role and school year so advisers and counsellors can act on results.</p>
+    <dl class="case-meta">
+      <div class="case-meta__row">
+        <dt>Type</dt>
+        <dd>Screening and guidance-support system</dd>
+      </div>
+      <div class="case-meta__row">
+        <dt>Focus</dt>
+        <dd>Structured screening, prescribed scoring, guidance workflows</dd>
+      </div>
+      <div class="case-meta__row">
+        <dt>Stack</dt>
+        <dd>Node, Express, PostgreSQL, iron-session</dd>
+      </div>
+      <div class="case-meta__row">
+        <dt>Evidence</dt>
+        <dd>4 approved screenshots, all synthetic demo data</dd>
+      </div>
+    </dl>
+  </section>
+
+  <div class="shell case-layout">
+
+    <nav class="case-toc" aria-label="On this page" data-od-id="case-toc">
+      <p class="caps case-toc__label">On this page</p>
+      <ul class="case-toc__list">
+        <li><a href="#starting-point">The starting point</a></li>
+        <li><a href="#how-it-works">How screening works</a></li>
+        <li><a href="#roles">Roles and privacy</a></li>
+        <li><a href="#evidence">What the evidence shows</a></li>
+        <li><a href="#scope">Scope: screening, not diagnosis</a></li>
+        <li><a href="#more">More case studies</a></li>
+      </ul>
+    </nav>
+
+    <article class="article">
+
+      <!-- 1. The starting point -->
+      <div class="section-head" id="starting-point" data-od-id="section-starting-point">
+        <h2>The starting point</h2>
+        <p class="section-head__lede">Screening that lives in paper forms or one-off spreadsheets cannot be revisited when a student needs follow-up two rounds later.</p>
+      </div>
+      <p>A screening round is only useful if the next round can be compared with it. Paper forms and spreadsheets lose that thread: the record of who was screened, when, and what was recommended sits apart from the conversation that follows.</p>
+      <p>CARS-SSR keeps every assessment structured, attributable, and organised by school year, so a counsellor looking at one student can see the whole history rather than the latest sheet. The system's job is to support a guidance conversation — it is explicitly not a diagnostic instrument.</p>
+
+      <!-- 2. How screening works -->
+      <div class="section-head" id="how-it-works" data-od-id="section-how-it-works">
+        <h2>How screening works</h2>
+        <p class="section-head__lede">Four surfaces, each with a distinct job: intake, batch assessment, dashboard, and student history.</p>
+      </div>
+
+      <h3>Intake</h3>
+      <p>Students begin an assessment with zero registration steps; consent is recorded before any answers are accepted. The captured page is the intake route itself, showing the flow a student meets first.</p>
+      <figure class="figure" id="fig-cars-01" data-od-id="evidence-cars-intake">
+        <div class="figure__frame">
+          <img src="../../assets/screenshots/cars/cars-ssr-01-intake-student-1440x1000.png"
+               width="1425" height="1369" loading="lazy"
+               alt="CARS-SSR student assessment intake page in demo mode: a yellow demo-environment banner at the top, the assessment introduction, and the start of the intake form.">
+        </div>
+        <figcaption class="figure__caption">
+          <span class="figure__desc">Student assessment intake: the first page a student meets.</span>
+          <span class="figure__note">Demo environment — synthetic data (San Isidro Integrated School is fictitious). Zero-write intake page captured with demo-shaped configuration because no consented-but-unanswered record existed.</span>
+          <a class="figure__zoom" href="../../assets/screenshots/cars/cars-ssr-01-intake-student-1440x1000.png" data-od-id="zoom-open-01">Enlarge</a>
+        </figcaption>
+      </figure>
+
+      <h3>Batch assessment</h3>
+      <p>Advisers work section by section. Risk detail is deliberately hidden at this role: the adviser completes the assessment without seeing another role's interpretation of the same responses.</p>
+      <figure class="figure" id="fig-cars-02" data-od-id="evidence-cars-batch">
+        <div class="figure__frame">
+          <img src="../../assets/screenshots/cars/cars-ssr-02-batch-assessment-adviser-1440x1000.png"
+               width="1425" height="1217" loading="lazy"
+               alt="CARS-SSR adviser batch assessment view in demo mode: a yellow demo-environment banner, section filters, and a grid of student columns for completing assessments.">
+        </div>
+        <figcaption class="figure__caption">
+          <span class="figure__desc">Adviser batch view: section-by-section assessment, risk detail hidden.</span>
+          <span class="figure__note">Demo environment — synthetic data (San Isidro Integrated School is fictitious).</span>
+          <a class="figure__zoom" href="../../assets/screenshots/cars/cars-ssr-02-batch-assessment-adviser-1440x1000.png" data-od-id="zoom-open-02">Enlarge</a>
+        </figcaption>
+      </figure>
+
+      <h3>Dashboard and follow-up</h3>
+      <p>Counsellors see distribution, roster and follow-up status in one view, which is where a screening result becomes a next action rather than a number in a file.</p>
+      <figure class="figure" id="fig-cars-03" data-od-id="evidence-cars-dashboard">
+        <div class="figure__frame">
+          <img src="../../assets/screenshots/cars/cars-ssr-03-counselor-dashboard-counselor-1440x1000.png"
+               width="1425" height="1425" loading="lazy"
+               alt="CARS-SSR counselor dashboard in demo mode: a yellow demo-environment banner, four summary metric cards, a risk-level distribution chart, a risk-by-grade-band table, and a filterable student roster.">
+        </div>
+        <figcaption class="figure__caption">
+          <span class="figure__desc">Counselor dashboard: metric cards, risk distribution, grade-band table, roster.</span>
+          <span class="figure__note">Demo environment — synthetic data (San Isidro Integrated School is fictitious). Risk figures are demo-dataset outputs of a screening instrument; not diagnosis, not the school's actual screening counts.</span>
+          <a class="figure__zoom" href="../../assets/screenshots/cars/cars-ssr-03-counselor-dashboard-counselor-1440x1000.png" data-od-id="zoom-open-03">Enlarge</a>
+        </figcaption>
+      </figure>
+
+      <h3>Student history</h3>
+      <p>One student's record across school years: multiple screening rounds, domain scores, T-scores and follow-up status, so the trend is visible without reconstructing it by hand.</p>
+      <figure class="figure" id="fig-cars-04" data-od-id="evidence-cars-history">
+        <div class="figure__frame">
+          <img src="../../assets/screenshots/cars/cars-ssr-04-student-detail-history-counselor-1440x1000.png"
+               width="1425" height="1250" loading="lazy"
+               alt="CARS-SSR student detail and history view in demo mode: a yellow demo-environment banner, student summary information, and a table of screening rounds across school years with domain scores and follow-up status.">
+        </div>
+        <figcaption class="figure__caption">
+          <span class="figure__desc">Student detail: multi-round history with domain scores and follow-up status.</span>
+          <span class="figure__note">Demo environment — synthetic data (San Isidro Integrated School is fictitious).</span>
+          <a class="figure__zoom" href="../../assets/screenshots/cars/cars-ssr-04-student-detail-history-counselor-1440x1000.png" data-od-id="zoom-open-04">Enlarge</a>
+        </figcaption>
+      </figure>
+
+      <blockquote class="pull-quote pull-quote--light">
+        <p>Every role sees the part of the record it needs, and nothing more.</p>
+      </blockquote>
+
+      <!-- 3. Roles and privacy -->
+      <div class="section-head" id="roles" data-od-id="section-roles">
+        <h2>Roles and privacy</h2>
+        <p class="section-head__lede">Role boundaries are enforced in the application, not by convention.</p>
+      </div>
+      <ul>
+        <li><strong>Adviser</strong> — completes batch assessments for assigned sections; risk interpretation is hidden by design at this role.</li>
+        <li><strong>Counsellor</strong> — student detail, screening history, follow-up status, and the printable report.</li>
+        <li><strong>Manager</strong> — aggregate views only: school-year round trends and per-adviser completion, with no student names.</li>
+        <li><strong>Admin</strong> — accounts and configuration.</li>
+      </ul>
+      <p>These boundaries were visible in the captured views rather than assumed: the adviser view carries no risk interpretation, and the manager view carries no names. Access logging exists on staff surfaces.</p>
+
+      <!-- 4. What the evidence shows -->
+      <div class="section-head" id="evidence" data-od-id="section-evidence">
+        <h2>What the evidence shows</h2>
+        <p class="section-head__lede">Two lists, never one: what the system itself reports, and what I report as the owner.</p>
+      </div>
+
+      <div class="stats" data-od-id="stats-cars">
+        <section class="stat-panel stat-panel--verified" data-od-id="stat-panel-verified">
+          <h3 class="stat-panel__head">
+            <span class="chip chip--verified">System-verified</span>
+            <span class="stat-panel__hint">From capture logs and audit reports</span>
+          </h3>
+          <dl class="stat">
+            <dt class="stat__term">Protected tables byte-identical before and after capture</dt>
+            <dd class="stat__value">12 / 12</dd>
+            <dd class="stat__source">Capture session verified database isolation directly.</dd>
+          </dl>
+          <dl class="stat">
+            <dt class="stat__term">Staff roles</dt>
+            <dd class="stat__value">4</dd>
+            <dd class="stat__source">Adviser, counsellor, manager, admin — each with its own view.</dd>
+          </dl>
+          <dl class="stat">
+            <dt class="stat__term">Registration steps before consent</dt>
+            <dd class="stat__value">0</dd>
+            <dd class="stat__source">Student intake is zero-registration by design.</dd>
+          </dl>
+          <dl class="stat">
+            <dt class="stat__term">Writes during the capture session</dt>
+            <dd class="stat__value">4</dd>
+            <dd class="stat__source">View rows in the counsellor access log, each attributable to a captured view.</dd>
+          </dl>
+        </section>
+
+        <section class="stat-panel stat-panel--reported" data-od-id="stat-panel-reported">
+          <h3 class="stat-panel__head">
+            <span class="chip chip--reported">Owner-reported</span>
+            <span class="stat-panel__hint">Supplied by the owner, not independently audited</span>
+          </h3>
+          <dl class="stat">
+            <dt class="stat__term">Adoption and turnaround figures</dt>
+            <dd class="stat__claim">Not supplied yet.</dd>
+            <dd class="stat__source">This panel stays empty until the owner approves figures. Demo-dataset counts are never used as school statistics.</dd>
+          </dl>
+          <dl class="stat">
+            <dt class="stat__term">Screening-outcome figures</dt>
+            <dd class="stat__claim">Not supplied yet.</dd>
+            <dd class="stat__source">Owner-reported claims appear here only once they are ready to stand without independent audit.</dd>
+          </dl>
+        </section>
+      </div>
+
+      <!-- 5. Scope -->
+      <div class="section-head" id="scope" data-od-id="section-scope">
+        <h2>Scope: screening, not diagnosis</h2>
+      </div>
+      <div class="note" data-od-id="note-scope">
+        <span class="note__label">Scope</span>
+        <p>CARS-SSR is a screening and guidance-support tool. It applies prescribed scoring rules to structured responses and organises them for follow-up. It does not diagnose a condition: the printable report states in its footer that results are a screening interpretation, not a medical diagnosis.</p>
+        <p>Student records are access-limited by role, and every screenshot on this page is synthetic demo data — the school shown does not exist.</p>
+      </div>
+      <p>Adopting a screening instrument is a decision about student welfare as much as about software. This system keeps the interpretation where a human already owns it: in the guidance conversation that follows the result.</p>
+
+      <!-- 6. More case studies -->
+      <div class="section-head" id="more" data-od-id="section-more">
+        <h2>More case studies</h2>
+      </div>
+      <div class="more-cases">
+        <a class="case-link" href="../../projects/scihigh-lite-lms/" data-od-id="case-link-scihigh">
+          <strong>SciHigh Lite LMS</strong>
+          <span>Browser-based programming assessment with automated tests and teacher workflows.</span>
+        </a>
+        <a class="case-link" href="../../projects/arubactrl/" data-od-id="case-link-arubactrl">
+          <strong>ArubaCTRL</strong>
+          <span>Command-line discovery and LLDP data turned into a practical network map.</span>
+        </a>
+      </div>
+      <p><a class="btn btn--primary" href="../../index.html#work" data-od-id="cta-all-case-studies">Back to all case studies</a></p>
+
+    </article>
+  </div>
+
+</main>
+
+<footer class="site-footer" data-od-id="site-footer">
+  <div class="shell">
+    <div class="site-footer__grid">
+      <div>
+        <a class="wordmark wordmark--dark" href="../../index.html">RoiInnovates</a>
+        <div class="site-footer__mark" aria-hidden="true"></div>
+        <p class="site-footer__tagline">Practical Digital Innovation for Education.</p>
+      </div>
+      <div>
+        <p class="site-footer__title">Case studies</p>
+        <ul class="site-footer__list">
+          <li><a href="../../projects/scihigh-lite-lms/">SciHigh Lite LMS</a></li>
+          <li><a href="../../projects/cars-ssr/">CARS-SSR</a></li>
+          <li><a href="../../projects/arubactrl/">ArubaCTRL</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="site-footer__title">Site</p>
+        <ul class="site-footer__list">
+          <li><a href="../../index.html">Home</a></li>
+          <li><a href="../../about/">About</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="site-footer__policy">Evidence policy: statistics are labelled system-verified or owner-reported, screenshots are approved application evidence shown with their required captions, and demo data is never presented as school data.</p>
+    <p class="site-footer__legal">© 2026 RoiInnovates.</p>
+  </div>
+</footer>
+
+
+  <!-- Screenshot lightbox: native <dialog> + a few lines of vanilla JS.
+       With JS disabled this element never opens and the Enlarge links above
+       stay plain direct-image links. -->
+  <dialog class="lightbox" id="lightbox" aria-labelledby="lightbox-caption">
+    <div class="lightbox__bar">
+      <button type="button" class="lightbox__btn" id="lightbox-prev" aria-label="Previous screenshot">&#8249;</button>
+      <button type="button" class="lightbox__btn" id="lightbox-next" aria-label="Next screenshot">&#8250;</button>
+      <button type="button" class="lightbox__close" id="lightbox-close">Close</button>
+    </div>
+    <img class="lightbox__img" id="lightbox-img" alt="">
+    <!-- populated at runtime from the clicked Enlarge link; no src until then -->
+    <p class="lightbox__caption" id="lightbox-caption" aria-live="polite"></p>
+  </dialog>
+
+  <script src="../../js/lightbox.js" defer></script></script>
+</body>
+</html>

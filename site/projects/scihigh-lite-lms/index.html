@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SciHigh Lite LMS - case study - RoiInnovates</title>
+<meta name="description" content="Case study: SciHigh Lite LMS, a browser-based programming assessment system with automated unit tests and teacher workflows, with system-verified evidence and clearly labelled owner-reported claims.">
+<link rel="stylesheet" href="../../css/bulma.min.css">
+<link rel="stylesheet" href="../../css/roinnovates.css">
+<!-- =====================================================================
+     Brand, favicon and social sharing
+     ---------------------------------------------------------------------
+     Asset references below are RELATIVE so the site works identically from
+     a GitHub Pages project subpath (/repo/) and from a custom-domain root.
+
+     Canonical / og:url / og:image MUST be absolute (social crawlers do not
+     resolve relative image URLs). No public origin exists yet — this
+     workspace is not even a git repository — so they use the reserved,
+     guaranteed-non-resolving placeholder host https://example.invalid/
+     (RFC 2606). Before deployment, replace EVERY occurrence of
+     https://example.invalid/ across all five pages with the real origin.
+     ===================================================================== -->
+<link rel="icon" href="../../assets/favicon/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../assets/favicon/favicon-32x32.png" sizes="32x32">
+<link rel="icon" href="../../assets/favicon/favicon-16x16.png" sizes="16x16">
+<link rel="apple-touch-icon" sizes="180x180" href="../../assets/favicon/apple-touch-icon.png">
+<meta name="theme-color" content="#0D2B45">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://example.invalid/projects/scihigh-lite-lms/">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="RoiInnovates">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="SciHigh Lite LMS — RoiInnovates">
+<meta property="og:description" content="Case study: SciHigh Lite LMS, a browser-based programming assessment system with automated unit tests and teacher workflows, with system-verified evidence and clearly labelled owner-reported claims.">
+<meta property="og:url" content="https://example.invalid/projects/scihigh-lite-lms/">
+<meta property="og:image" content="https://example.invalid/assets/og/roiinnovates-og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:alt" content="RoiInnovates brand card: the name RoiInnovates, the line Practical Digital Innovation for Education, and the message Build for people. Engineer for the long run.">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="SciHigh Lite LMS — RoiInnovates">
+<meta name="twitter:description" content="Case study: SciHigh Lite LMS, a browser-based programming assessment system with automated unit tests and teacher workflows, with system-verified evidence and clearly labelled owner-reported claims.">
+<meta name="twitter:image" content="https://example.invalid/assets/og/roiinnovates-og.png">
+<meta name="twitter:image:alt" content="RoiInnovates brand card: the name RoiInnovates, the line Practical Digital Innovation for Education, and the message Build for people. Engineer for the long run.">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header" data-od-id="site-header">
+  <div class="site-header__bar shell">
+    <a class="wordmark" href="../../index.html" data-od-id="wordmark">RoiInnovates</a>
+    <input type="checkbox" id="nav-toggle" class="nav-toggle">
+    <label class="nav-toggle__label" for="nav-toggle">Menu</label>
+    <nav class="site-nav" aria-label="Primary" data-od-id="nav-primary">
+      <ul class="site-nav__list">
+        <li><a href="../../index.html">Home</a></li>
+        <li><a href="../../projects/scihigh-lite-lms/" aria-current="page">SciHigh Lite</a></li>
+        <li><a href="../../projects/cars-ssr/">CARS-SSR</a></li>
+        <li><a href="../../projects/arubactrl/">ArubaCTRL</a></li>
+        <li><a href="../../about/">About</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- Case-study header -->
+  <section class="case-head shell" data-od-id="case-head" aria-labelledby="case-title">
+    <p class="caps">Case study</p>
+    <h1 class="case-head__title" id="case-title">SciHigh Lite LMS</h1>
+    <p class="lede case-head__lede">Browser-based programming assessment for high-school classes: students test their own code in the browser, teachers grade and give feedback in one place.</p>
+    <dl class="case-meta">
+      <div class="case-meta__row">
+        <dt>Type</dt>
+        <dd>Learning management system</dd>
+      </div>
+      <div class="case-meta__row">
+        <dt>Focus</dt>
+        <dd>Programming assessment and teacher workflows</dd>
+      </div>
+      <div class="case-meta__row">
+        <dt>Stack</dt>
+        <dd>Node, Express, EJS, PostgreSQL, iron-session</dd>
+      </div>
+      <div class="case-meta__row">
+        <dt>Evidence</dt>
+        <dd>4 approved screenshots, 2 captured test runs</dd>
+      </div>
+    </dl>
+  </section>
+
+  <div class="shell case-layout">
+
+    <nav class="case-toc" aria-label="On this page" data-od-id="case-toc">
+      <p class="caps case-toc__label">On this page</p>
+      <ul class="case-toc__list">
+        <li><a href="#starting-point">The starting point</a></li>
+        <li><a href="#how-it-works">How it works</a></li>
+        <li><a href="#evidence">What the evidence shows</a></li>
+        <li><a href="#scope">Scope and limits</a></li>
+        <li><a href="#more">More case studies</a></li>
+      </ul>
+    </nav>
+
+    <article class="article">
+
+      <!-- 1. The starting point -->
+      <div class="section-head" id="starting-point" data-od-id="section-starting-point">
+        <h2>The starting point</h2>
+        <p class="section-head__lede">Assessing programming work by hand puts the teacher between the student and the answer.</p>
+      </div>
+      <p>In a class set, marking code means collecting work, running it, and recording a result one student at a time. Feedback arrives after the moment a student could still act on it, and the record of who attempted what lives in a separate spreadsheet.</p>
+      <p>SciHigh Lite LMS moves that check into the activity itself. A student writes code, runs the activity's automated tests, and sees the result immediately. The same work then flows into the teacher's gradebook, so assessment, feedback, and final grades stay in one system.</p>
+
+      <!-- 2. How it works -->
+      <div class="section-head" id="how-it-works" data-od-id="section-how-it-works">
+        <h2>How it works</h2>
+        <p class="section-head__lede">A server-rendered application with three roles: student, teacher, and admin.</p>
+      </div>
+      <p>Everything a student needs to attempt an activity is on one page: the problem statement, the editor, the test runner, and the console. Nothing important is hidden behind a second system.</p>
+
+      <h3>Student dashboard</h3>
+      <p>The dashboard is the starting point: courses, current work, and a missing-work list, so the next task is never a guess.</p>
+      <figure class="figure" id="fig-scihigh-01" data-od-id="evidence-student-dashboard">
+        <div class="figure__frame">
+          <img src="../../assets/screenshots/kupp/scihigh-lite-lms-01-dashboard-student-1440x1000.png"
+               width="1425" height="1533" loading="lazy"
+               alt="SciHigh Lite student dashboard: a welcome banner, a missing-work list, and course cards below it.">
+        </div>
+        <figcaption class="figure__caption">
+          <span class="figure__desc">Student dashboard: welcome banner, missing-work list, course cards.</span>
+          <span class="figure__note">Approved redacted derivative; the account name is blurred in the header and welcome banner.</span>
+          <a class="figure__zoom" href="../../assets/screenshots/kupp/scihigh-lite-lms-01-dashboard-student-1440x1000.png" data-od-id="zoom-open-01">Enlarge</a>
+        </figcaption>
+      </figure>
+
+      <h3>Automated test runs</h3>
+      <p>Each coding activity carries its own tests. A Python activity runs them in the browser through Brython; a JavaScript activity runs them through a Web Worker test runner. Either way the student gets the result at once, and running the tests does not create a submission until the student submits.</p>
+      <figure class="figure" id="fig-scihigh-02" data-od-id="evidence-python-activity">
+        <div class="figure__frame">
+          <img src="../../assets/screenshots/kupp/scihigh-lite-lms-02-python-activity-student-1440x1000.png"
+               width="1425" height="1052" loading="lazy"
+               alt="Python activity: task instructions on the left, a code editor with Run Tests controls on the right, and console output below showing five tests run with no failures.">
+        </div>
+        <figcaption class="figure__caption">
+          <span class="figure__desc">Python activity: instructions, editor with Run Tests, console output.</span>
+          <span class="figure__note">Approved redacted derivative; the account chip is blurred, the test output is preserved.</span>
+          <a class="figure__zoom" href="../../assets/screenshots/kupp/scihigh-lite-lms-02-python-activity-student-1440x1000.png" data-od-id="zoom-open-02">Enlarge</a>
+        </figcaption>
+      </figure>
+
+      <figure class="figure" id="fig-scihigh-03" data-od-id="evidence-js-activity">
+        <div class="figure__frame">
+          <img src="../../assets/screenshots/kupp/scihigh-lite-lms-03-js-activity-student-1440x1000.png"
+               width="1440" height="1000" loading="lazy"
+               alt="JavaScript activity: a test-results table and a score box showing three of three tests passed.">
+        </div>
+        <figcaption class="figure__caption">
+          <span class="figure__desc">JavaScript activity: test-results table and score box.</span>
+          <span class="figure__note">Approved redacted derivative; the account chip is blurred, the score is preserved.</span>
+          <a class="figure__zoom" href="../../assets/screenshots/kupp/scihigh-lite-lms-03-js-activity-student-1440x1000.png" data-od-id="zoom-open-03">Enlarge</a>
+        </figcaption>
+      </figure>
+
+      <h3>Teacher workflows</h3>
+      <p>Teachers grade assignment by assignment in the gradebook, write feedback next to the score, and use the class view to see where a cohort is struggling before the term closes.</p>
+      <figure class="figure" id="fig-scihigh-04" data-od-id="evidence-gradebook">
+        <div class="figure__frame">
+          <img src="../../assets/screenshots/kupp/scihigh-lite-lms-04-gradebook-teacher-1440x1000.png"
+               width="1425" height="1268" loading="lazy"
+               alt="Teacher gradebook: a filterable table of student rows with status, scores and feedback columns, all values blurred.">
+        </div>
+        <figcaption class="figure__caption">
+          <span class="figure__desc">Teacher gradebook: per-assignment grading with feedback.</span>
+          <span class="figure__note">Approved redacted derivative; names, timestamps, scores and feedback are blurred, the table structure is preserved.</span>
+          <a class="figure__zoom" href="../../assets/screenshots/kupp/scihigh-lite-lms-04-gradebook-teacher-1440x1000.png" data-od-id="zoom-open-04">Enlarge</a>
+        </figcaption>
+      </figure>
+
+      <blockquote class="pull-quote pull-quote--light">
+        <p>Students see the test result the moment they run it, in the browser, without waiting for a marker.</p>
+      </blockquote>
+
+      <!-- 3. What the evidence shows -->
+      <div class="section-head" id="evidence" data-od-id="section-evidence">
+        <h2>What the evidence shows</h2>
+        <p class="section-head__lede">Two lists, never one: what the system itself reports, and what I report as the owner.</p>
+      </div>
+
+      <div class="stats" data-od-id="stats-scihigh">
+        <section class="stat-panel stat-panel--verified" data-od-id="stat-panel-verified">
+          <h3 class="stat-panel__head">
+            <span class="chip chip--verified">System-verified</span>
+            <span class="stat-panel__hint">From capture logs and project documentation</span>
+          </h3>
+          <dl class="stat">
+            <dt class="stat__term">Python activity test run</dt>
+            <dd class="stat__value">5 / 5</dd>
+            <dd class="stat__source">Captured run: executed in the browser, no submission created.</dd>
+          </dl>
+          <dl class="stat">
+            <dt class="stat__term">JavaScript activity test run</dt>
+            <dd class="stat__value">3 / 3</dd>
+            <dd class="stat__source">Captured run through the Evaluate Function test runner.</dd>
+          </dl>
+          <dl class="stat">
+            <dt class="stat__term">Access roles</dt>
+            <dd class="stat__value">3</dd>
+            <dd class="stat__source">Student, teacher, admin; enforced on the server.</dd>
+          </dl>
+          <dl class="stat">
+            <dt class="stat__term">CDN dependencies</dt>
+            <dd class="stat__value">0</dd>
+            <dd class="stat__source">Assets served locally, per project documentation: school networks and a strict content policy.</dd>
+          </dl>
+        </section>
+
+        <section class="stat-panel stat-panel--reported" data-od-id="stat-panel-reported">
+          <h3 class="stat-panel__head">
+            <span class="chip chip--reported">Owner-reported</span>
+            <span class="stat-panel__hint">Supplied by the owner, not independently audited</span>
+          </h3>
+          <dl class="stat">
+            <dt class="stat__term">Infrastructure cost</dt>
+            <dd class="stat__claim">Reduced for school assessment work.</dd>
+            <dd class="stat__source">Owner-reported; figure to be supplied by the owner.</dd>
+          </dl>
+          <dl class="stat">
+            <dt class="stat__term">Assessment turnaround</dt>
+            <dd class="stat__claim">Reduced for graded programming work.</dd>
+            <dd class="stat__source">Owner-reported; figure to be supplied by the owner.</dd>
+          </dl>
+        </section>
+      </div>
+
+      <!-- 4. Scope and limits -->
+      <div class="section-head" id="scope" data-od-id="section-scope">
+        <h2>Scope and limits</h2>
+      </div>
+      <div class="note" data-od-id="note-scope">
+        <span class="note__label">Scope</span>
+        <p>Automated tests check exactly what an activity defines. They do not judge code quality, style, or understanding beyond those tests, and a passing run is not a grade on its own.</p>
+        <p>The class view describes one class in one school. It is a classroom tool, not a cross-school analytics product.</p>
+        <p>Figures labelled owner-reported are my own accounting of cost and time. They have not been independently audited, and no figure appears here until it is ready to stand up to that test.</p>
+      </div>
+      <p>The screenshots on this page are approved, redacted derivatives of real captures: names, scores, and account details are blurred, while structure and test output are preserved so the evidence stays readable.</p>
+
+      <!-- 5. More case studies -->
+      <div class="section-head" id="more" data-od-id="section-more">
+        <h2>More case studies</h2>
+      </div>
+      <div class="more-cases">
+        <a class="case-link" href="../../projects/cars-ssr/" data-od-id="case-link-cars">
+          <strong>CARS-SSR</strong>
+          <span>Structured screening and guidance workflows for student support.</span>
+        </a>
+        <a class="case-link" href="../../projects/arubactrl/" data-od-id="case-link-arubactrl">
+          <strong>ArubaCTRL</strong>
+          <span>Command-line discovery and LLDP data turned into a practical network map.</span>
+        </a>
+      </div>
+      <p><a class="btn btn--primary" href="index.html#work" data-od-id="cta-all-case-studies">Back to all case studies</a></p>
+
+    </article>
+  </div>
+
+</main>
+
+<footer class="site-footer" data-od-id="site-footer">
+  <div class="shell">
+    <div class="site-footer__grid">
+      <div>
+        <a class="wordmark wordmark--dark" href="../../index.html">RoiInnovates</a>
+        <div class="site-footer__mark" aria-hidden="true"></div>
+        <p class="site-footer__tagline">Practical Digital Innovation for Education.</p>
+      </div>
+      <div>
+        <p class="site-footer__title">Case studies</p>
+        <ul class="site-footer__list">
+          <li><a href="../../projects/scihigh-lite-lms/">SciHigh Lite LMS</a></li>
+          <li><a href="../../projects/cars-ssr/">CARS-SSR</a></li>
+          <li><a href="../../projects/arubactrl/">ArubaCTRL</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="site-footer__title">Site</p>
+        <ul class="site-footer__list">
+          <li><a href="../../index.html">Home</a></li>
+          <li><a href="../../about/">About</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="site-footer__policy">Evidence policy: statistics are labelled system-verified or owner-reported, screenshots are approved application evidence shown with their required captions, and demo data is never presented as school data.</p>
+    <p class="site-footer__legal">© 2026 RoiInnovates.</p>
+  </div>
+</footer>
+
+
+  <!-- Screenshot lightbox: native <dialog> + a few lines of vanilla JS.
+       With JS disabled this element never opens and the Enlarge links above
+       stay plain direct-image links. -->
+  <dialog class="lightbox" id="lightbox" aria-labelledby="lightbox-caption">
+    <div class="lightbox__bar">
+      <button type="button" class="lightbox__btn" id="lightbox-prev" aria-label="Previous screenshot">&#8249;</button>
+      <button type="button" class="lightbox__btn" id="lightbox-next" aria-label="Next screenshot">&#8250;</button>
+      <button type="button" class="lightbox__close" id="lightbox-close">Close</button>
+    </div>
+    <img class="lightbox__img" id="lightbox-img" alt="">
+    <!-- populated at runtime from the clicked Enlarge link; no src until then -->
+    <p class="lightbox__caption" id="lightbox-caption" aria-live="polite"></p>
+  </dialog>
+
+  <script src="../../js/lightbox.js" defer></script></script>
+</body>
+</html>

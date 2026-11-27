@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ArubaCTRL - case study - RoiInnovates</title>
+<meta name="description" content="Case study: ArubaCTRL, a campus network operations console that turns command-line discovery and LLDP neighbour information into useful network visualizations — inventory, a merged topology diagram, health monitoring and a CLI reference in one console.">
+<link rel="stylesheet" href="../../css/bulma.min.css">
+<link rel="stylesheet" href="../../css/roinnovates.css">
+<!-- =====================================================================
+     Brand, favicon and social sharing
+     ---------------------------------------------------------------------
+     Asset references below are RELATIVE so the site works identically from
+     a GitHub Pages project subpath (/repo/) and from a custom-domain root.
+
+     Canonical / og:url / og:image MUST be absolute (social crawlers do not
+     resolve relative image URLs). No public origin exists yet — this
+     workspace is not even a git repository — so they use the reserved,
+     guaranteed-non-resolving placeholder host https://example.invalid/
+     (RFC 2606). Before deployment, replace EVERY occurrence of
+     https://example.invalid/ across all five pages with the real origin.
+     ===================================================================== -->
+<link rel="icon" href="../../assets/favicon/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../assets/favicon/favicon-32x32.png" sizes="32x32">
+<link rel="icon" href="../../assets/favicon/favicon-16x16.png" sizes="16x16">
+<link rel="apple-touch-icon" sizes="180x180" href="../../assets/favicon/apple-touch-icon.png">
+<meta name="theme-color" content="#0D2B45">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://example.invalid/projects/arubactrl/">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="RoiInnovates">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="ArubaCTRL — RoiInnovates">
+<meta property="og:description" content="Case study: ArubaCTRL, a campus network operations console that turns command-line discovery and LLDP neighbour information into useful network visualizations — inventory, a merged topology diagram, health monitoring and a CLI reference in one console.">
+<meta property="og:url" content="https://example.invalid/projects/arubactrl/">
+<meta property="og:image" content="https://example.invalid/assets/og/roiinnovates-og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:alt" content="RoiInnovates brand card: the name RoiInnovates, the line Practical Digital Innovation for Education, and the message Build for people. Engineer for the long run.">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="ArubaCTRL — RoiInnovates">
+<meta name="twitter:description" content="Case study: ArubaCTRL, a campus network operations console that turns command-line discovery and LLDP neighbour information into useful network visualizations — inventory, a merged topology diagram, health monitoring and a CLI reference in one console.">
+<meta name="twitter:image" content="https://example.invalid/assets/og/roiinnovates-og.png">
+<meta name="twitter:image:alt" content="RoiInnovates brand card: the name RoiInnovates, the line Practical Digital Innovation for Education, and the message Build for people. Engineer for the long run.">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header" data-od-id="site-header">
+  <div class="site-header__bar shell">
+    <a class="wordmark" href="../../index.html" data-od-id="wordmark">RoiInnovates</a>
+    <input type="checkbox" id="nav-toggle" class="nav-toggle">
+    <label class="nav-toggle__label" for="nav-toggle">Menu</label>
+    <nav class="site-nav" aria-label="Primary" data-od-id="nav-primary">
+      <ul class="site-nav__list">
+        <li><a href="../../index.html">Home</a></li>
+        <li><a href="../../projects/scihigh-lite-lms/">SciHigh Lite</a></li>
+        <li><a href="../../projects/cars-ssr/">CARS-SSR</a></li>
+        <li><a href="../../projects/arubactrl/" aria-current="page">ArubaCTRL</a></li>
+        <li><a href="../../about/">About</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- Case-study header -->
+  <section class="case-head shell" data-od-id="case-head" aria-labelledby="case-title">
+    <p class="caps">Case study</p>
+    <h1 class="case-head__title" id="case-title">ArubaCTRL</h1>
+    <p class="lede case-head__lede">Command-line discovery and LLDP information turned into useful network visualizations for school switch infrastructure: inventory, a merged topology diagram, health monitoring and a CLI reference in one console.</p>
+    <dl class="case-meta">
+      <div class="case-meta__row">
+        <dt>Type</dt>
+        <dd>Network operations console</dd>
+      </div>
+      <div class="case-meta__row">
+        <dt>Focus</dt>
+        <dd>Inventory, topology visualization, health, CLI reference</dd>
+      </div>
+      <div class="case-meta__row">
+        <dt>Stack</dt>
+        <dd>Node, SQLite, session roles, safe mock by default</dd>
+      </div>
+      <div class="case-meta__row">
+        <dt>Evidence</dt>
+        <dd>5 approved screenshots, including one tall topology diagram</dd>
+      </div>
+    </dl>
+  </section>
+
+  <div class="shell case-layout">
+
+    <nav class="case-toc" aria-label="On this page" data-od-id="case-toc">
+      <p class="caps case-toc__label">On this page</p>
+      <ul class="case-toc__list">
+        <li><a href="#starting-point">The starting point</a></li>
+        <li><a href="#how-it-works">How it works</a></li>
+        <li><a href="#topology">The topology</a></li>
+        <li><a href="#evidence">What the evidence shows</a></li>
+        <li><a href="#scope">Scope and limits</a></li>
+        <li><a href="#more">More case studies</a></li>
+      </ul>
+    </nav>
+
+    <article class="article">
+
+      <!-- 1. The starting point -->
+      <div class="section-head" id="starting-point" data-od-id="section-starting-point">
+        <h2>The starting point</h2>
+        <p class="section-head__lede">Neighbour information arrives as command-line output: port IDs, uplinks, hostnames in text.</p>
+      </div>
+      <p>Seeing the structure of a building's network means either reading that text carefully every time or drawing it again by hand. Both are slow, and the hand-drawn version is out of date the moment a port moves.</p>
+      <p>ArubaCTRL reads what the switches already report and draws it. The value is not novelty — it is that an operator can look at a building and see its relationships without reconstructing them from a terminal session.</p>
+
+      <!-- 2. How it works -->
+      <div class="section-head" id="how-it-works" data-od-id="section-how-it-works">
+        <h2>How it works</h2>
+        <p class="section-head__lede">Four surfaces over one store: dashboard, inventory, health, and the CLI reference.</p>
+      </div>
+
+      <h3>Dashboard</h3>
+      <p>Fleet overview, recent audit entries and configuration-backup status on one screen. The capture banner reads "Safe mock active / No live SSH", which is the safety model stating itself rather than a footnote.</p>
+      <figure class="figure" id="fig-aruba-01" data-od-id="evidence-aruba-dashboard">
+        <div class="figure__frame">
+          <img src="../../assets/screenshots/arubactrl/arubactrl-01-dashboard-operator-1440x1000.png"
+               width="1425" height="1010" loading="lazy"
+               alt="ArubaCTRL operations dashboard: fleet overview metric cards showing nineteen switches online, a recent-audits list, and a health distribution panel, with a classroom safe-mock status banner.">
+        </div>
+        <figcaption class="figure__caption">
+          <span class="figure__desc">Operations dashboard: fleet overview, recent audits, health distribution.</span>
+          <span class="figure__note">Approved redacted derivative; user name, greeting and audit device entries are blurred. Safe mock active, no live SSH.</span>
+          <a class="figure__zoom" href="../../assets/screenshots/arubactrl/arubactrl-01-dashboard-operator-1440x1000.png" data-od-id="zoom-open-01">Enlarge</a>
+        </figcaption>
+      </figure>
+
+      <h3>Inventory</h3>
+      <p>All managed switches with hostname, location, management address, hardware model, OS family and health state — the table an operator checks before touching anything.</p>
+      <figure class="figure" id="fig-aruba-02" data-od-id="evidence-aruba-inventory">
+        <div class="figure__frame">
+          <img src="../../assets/screenshots/arubactrl/arubactrl-02-inventory-operator-1440x1000.png"
+               width="1425" height="1010" loading="lazy"
+               alt="ArubaCTRL switch inventory table: columns for switch, platform, location, health, last check and actions, with seven rows visible and the sensitive columns blurred.">
+        </div>
+        <figcaption class="figure__caption">
+          <span class="figure__desc">Switch inventory: hostname, platform, location, health, last check.</span>
+          <span class="figure__note">Approved redacted derivative; hostnames, device IDs, private IP and port pairs, and building/floor locations are blurred. Platform, health and last-check columns are preserved.</span>
+          <a class="figure__zoom" href="../../assets/screenshots/arubactrl/arubactrl-02-inventory-operator-1440x1000.png" data-od-id="zoom-open-02">Enlarge</a>
+        </figcaption>
+      </figure>
+
+      <h3>Health monitoring and CLI reference</h3>
+      <p>A TCP-probed target table carries latency and failure status per device, and a CLI manual keeps the 44 generic AOS-S and AOS-CX command entries an operator looks up mid-task — in the same console, not a second window.</p>
+      <div class="figure-pair">
+        <figure class="figure" id="fig-aruba-04" data-od-id="evidence-aruba-health">
+          <div class="figure__frame">
+            <img src="../../assets/screenshots/arubactrl/arubactrl-04-health-monitoring-admin-1440x1000.png"
+                 width="1425" height="1001" loading="lazy"
+                 alt="ArubaCTRL health monitoring table: columns for selection, name, IP, type, port, status, last check, latency and failures, with two monitored device rows.">
+          </div>
+          <figcaption class="figure__caption">
+            <span class="figure__desc">Health monitoring: TCP probes with latency and failure status.</span>
+            <span class="figure__note">Approved redacted derivative; device names, per-device locations and private addresses are blurred.</span>
+            <a class="figure__zoom" href="../../assets/screenshots/arubactrl/arubactrl-04-health-monitoring-admin-1440x1000.png" data-od-id="zoom-open-04">Enlarge</a>
+          </figcaption>
+        </figure>
+        <figure class="figure" id="fig-aruba-05" data-od-id="evidence-aruba-cli">
+          <div class="figure__frame">
+            <img src="../../assets/screenshots/arubactrl/arubactrl-05-cli-manual-viewer-1440x1000.png"
+                 width="1425" height="984" loading="lazy"
+                 alt="ArubaCTRL CLI manual viewer: reference cards for access VLAN, tagged VLAN and trunk commands with AOS-S and AOS-CX syntax examples.">
+          </div>
+          <figcaption class="figure__caption">
+            <span class="figure__desc">CLI manual: command reference with both syntax families.</span>
+            <span class="figure__note">Approved redacted derivative; the sidebar account block and the live VLAN values in the examples are blurred, the command syntax is preserved.</span>
+            <a class="figure__zoom" href="../../assets/screenshots/arubactrl/arubactrl-05-cli-manual-viewer-1440x1000.png" data-od-id="zoom-open-05">Enlarge</a>
+          </figcaption>
+        </figure>
+      </div>
+
+      <!-- 3. The topology -->
+      <div class="section-head" id="topology" data-od-id="section-topology">
+        <h2>The topology</h2>
+        <p class="section-head__lede">Stored LLDP diagrams are merged into one read-only graph: what each switch reported as its neighbour, drawn instead of read.</p>
+      </div>
+      <p>This is the part that changes the conversation. A network engineer who can see a building's adjacency does not have to hold it in their head, and someone who has never read LLDP output can still see which switch connects where. The diagram is rebuilt from saved per-switch evidence — no live SSH and no network discovery run to produce it.</p>
+
+      <figure class="figure figure--tall" id="fig-aruba-03" data-od-id="evidence-aruba-topology">
+        <div class="figure__frame">
+          <img src="../../assets/screenshots/arubactrl/arubactrl-03-campus-map-admin-1440x1000.png"
+               width="1168" height="1558" loading="lazy"
+               alt="ArubaCTRL campus map page: coverage metrics above a merged LLDP topology diagram where one managed switch connects to two uplinks and a floor access point, with a legend for managed, unresolved and external nodes.">
+        </div>
+        <figcaption class="figure__caption">
+          <span class="figure__desc">Merged LLDP diagram: one edge switch, its uplinks and a floor access point. Partial dorm topology, not the whole campus.</span>
+          <span class="figure__note">Approved as-is and unredacted by owner decision. The diagram page states it shows reported LLDP adjacency, not verified physical cabling, with coverage of 11 of 19 inventory entries having a saved diagram.</span>
+          <a class="figure__zoom" href="../../assets/screenshots/arubactrl/arubactrl-03-campus-map-admin-1440x1000.png" data-od-id="zoom-open-03">Enlarge</a>
+        </figcaption>
+      </figure>
+
+      <blockquote class="pull-quote pull-quote--light">
+        <p>Command-line discovery becomes a picture an operator can act on, without buying a separate visualization package.</p>
+      </blockquote>
+
+      <!-- 4. What the evidence shows -->
+      <div class="section-head" id="evidence" data-od-id="section-evidence">
+        <h2>What the evidence shows</h2>
+        <p class="section-head__lede">Two lists, never one: what the system itself reports, and what I report as the owner.</p>
+      </div>
+
+      <div class="stats" data-od-id="stats-aruba">
+        <section class="stat-panel stat-panel--verified" data-od-id="stat-panel-verified">
+          <h3 class="stat-panel__head">
+            <span class="chip chip--verified">System-verified</span>
+            <span class="stat-panel__hint">From capture logs and project documentation</span>
+          </h3>
+          <dl class="stat">
+            <dt class="stat__term">Managed switches in inventory</dt>
+            <dd class="stat__value">19</dd>
+            <dd class="stat__source">Counted in the captured inventory and dashboard views.</dd>
+          </dl>
+          <dl class="stat">
+            <dt class="stat__term">Inventory entries with a saved diagram</dt>
+            <dd class="stat__value">11 / 19</dd>
+            <dd class="stat__source">Coverage stated on the captured campus-map view; the rest are listed as missing.</dd>
+          </dl>
+          <dl class="stat">
+            <dt class="stat__term">CLI manual entries</dt>
+            <dd class="stat__value">44</dd>
+            <dd class="stat__source">Generic AOS-S and AOS-CX command entries in the captured manual view.</dd>
+          </dl>
+          <dl class="stat">
+            <dt class="stat__term">Live SSH during capture</dt>
+            <dd class="stat__value">Disabled</dd>
+            <dd class="stat__source">Safe-mock banner visible in the captured views; live integrations were off.</dd>
+          </dl>
+        </section>
+
+        <section class="stat-panel stat-panel--reported" data-od-id="stat-panel-reported">
+          <h3 class="stat-panel__head">
+            <span class="chip chip--reported">Owner-reported</span>
+            <span class="stat-panel__hint">Supplied by the owner, not independently audited</span>
+          </h3>
+          <dl class="stat">
+            <dt class="stat__term">Separate visualization licence</dt>
+            <dd class="stat__claim">Not required for the mapping work ArubaCTRL does.</dd>
+            <dd class="stat__source">Owner-reported. ArubaCTRL is practical mapping, not a replacement for a commercial network management platform.</dd>
+          </dl>
+          <dl class="stat">
+            <dt class="stat__term">Time to produce a building-level diagram</dt>
+            <dd class="stat__claim">Reduced.</dd>
+            <dd class="stat__source">Owner-reported; figure to be supplied by the owner.</dd>
+          </dl>
+        </section>
+      </div>
+
+      <!-- 5. Scope and limits -->
+      <div class="section-head" id="scope" data-od-id="section-scope">
+        <h2>Scope and limits</h2>
+      </div>
+      <div class="note" data-od-id="note-scope">
+        <span class="note__label">Scope</span>
+        <p>The diagram on this page is a <strong>partial dorm network topology</strong>: one edge switch, its uplinks, and a floor access point. It is <strong>not the whole campus network</strong>, and coverage is limited to the switches that have saved diagrams.</p>
+        <p>ArubaCTRL is practical mapping and operational visibility for school infrastructure. It does <strong>not</strong> replace a commercial network management platform, and it does not verify physical cabling — the graph shows what devices reported over LLDP.</p>
+        <p>Classroom use runs in safe mock mode, away from live devices.</p>
+      </div>
+      <p>The screenshots on this page are approved derivatives of real captures: identifying network details are blurred where the brief required it, the topology diagram is approved unredacted as genuine evidence, and structure is preserved throughout.</p>
+
+      <!-- 6. More case studies -->
+      <div class="section-head" id="more" data-od-id="section-more">
+        <h2>More case studies</h2>
+      </div>
+      <div class="more-cases">
+        <a class="case-link" href="../../projects/scihigh-lite-lms/" data-od-id="case-link-scihigh">
+          <strong>SciHigh Lite LMS</strong>
+          <span>Browser-based programming assessment with automated tests and teacher workflows.</span>
+        </a>
+        <a class="case-link" href="../../projects/cars-ssr/" data-od-id="case-link-cars">
+          <strong>CARS-SSR</strong>
+          <span>Structured screening and guidance workflows for student support.</span>
+        </a>
+      </div>
+      <p><a class="btn btn--primary" href="../../index.html#work" data-od-id="cta-all-case-studies">Back to all case studies</a></p>
+
+    </article>
+  </div>
+
+</main>
+
+<footer class="site-footer" data-od-id="site-footer">
+  <div class="shell">
+    <div class="site-footer__grid">
+      <div>
+        <a class="wordmark wordmark--dark" href="../../index.html">RoiInnovates</a>
+        <div class="site-footer__mark" aria-hidden="true"></div>
+        <p class="site-footer__tagline">Practical Digital Innovation for Education.</p>
+      </div>
+      <div>
+        <p class="site-footer__title">Case studies</p>
+        <ul class="site-footer__list">
+          <li><a href="../../projects/scihigh-lite-lms/">SciHigh Lite LMS</a></li>
+          <li><a href="../../projects/cars-ssr/">CARS-SSR</a></li>
+          <li><a href="../../projects/arubactrl/">ArubaCTRL</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="site-footer__title">Site</p>
+        <ul class="site-footer__list">
+          <li><a href="../../index.html">Home</a></li>
+          <li><a href="../../about/">About</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="site-footer__policy">Evidence policy: statistics are labelled system-verified or owner-reported, screenshots are approved application evidence shown with their required captions, and demo data is never presented as school data.</p>
+    <p class="site-footer__legal">© 2026 RoiInnovates.</p>
+  </div>
+</footer>
+
+
+  <!-- Screenshot lightbox: native <dialog> + a few lines of vanilla JS.
+       With JS disabled this element never opens and the Enlarge links above
+       stay plain direct-image links. -->
+  <dialog class="lightbox" id="lightbox" aria-labelledby="lightbox-caption">
+    <div class="lightbox__bar">
+      <button type="button" class="lightbox__btn" id="lightbox-prev" aria-label="Previous screenshot">&#8249;</button>
+      <button type="button" class="lightbox__btn" id="lightbox-next" aria-label="Next screenshot">&#8250;</button>
+      <button type="button" class="lightbox__close" id="lightbox-close">Close</button>
+    </div>
+    <img class="lightbox__img" id="lightbox-img" alt="">
+    <!-- populated at runtime from the clicked Enlarge link; no src until then -->
+    <p class="lightbox__caption" id="lightbox-caption" aria-live="polite"></p>
+  </dialog>
+
+  <script src="../../js/lightbox.js" defer></script></script>
+</body>
+</html>

@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RoiInnovates - Practical Digital Innovation for Education</title>
+<meta name="description" content="RoiInnovates is the innovation portfolio of Roy Canseco: SciHigh Lite LMS, CARS-SSR and ArubaCTRL, documented with system-verified evidence and clearly labelled owner-reported claims.">
+<link rel="stylesheet" href="css/bulma.min.css">
+<link rel="stylesheet" href="css/roinnovates.css">
+<!-- =====================================================================
+     Brand, favicon and social sharing
+     ---------------------------------------------------------------------
+     Asset references below are RELATIVE so the site works identically from
+     a GitHub Pages project subpath (/repo/) and from a custom-domain root.
+
+     Canonical / og:url / og:image MUST be absolute (social crawlers do not
+     resolve relative image URLs). No public origin exists yet — this
+     workspace is not even a git repository — so they use the reserved,
+     guaranteed-non-resolving placeholder host https://example.invalid/
+     (RFC 2606). Before deployment, replace EVERY occurrence of
+     https://example.invalid/ across all five pages with the real origin.
+     ===================================================================== -->
+<link rel="icon" href="assets/favicon/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/favicon/favicon-32x32.png" sizes="32x32">
+<link rel="icon" href="assets/favicon/favicon-16x16.png" sizes="16x16">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/favicon/apple-touch-icon.png">
+<meta name="theme-color" content="#0D2B45">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://example.invalid/">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="RoiInnovates">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="RoiInnovates — Practical Digital Innovation for Education">
+<meta property="og:description" content="RoiInnovates is the innovation portfolio of Roy Canseco: SciHigh Lite LMS, CARS-SSR and ArubaCTRL, documented with system-verified evidence and clearly labelled owner-reported claims.">
+<meta property="og:url" content="https://example.invalid/">
+<meta property="og:image" content="https://example.invalid/assets/og/roiinnovates-og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:alt" content="RoiInnovates brand card: the name RoiInnovates, the line Practical Digital Innovation for Education, and the message Build for people. Engineer for the long run.">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="RoiInnovates — Practical Digital Innovation for Education">
+<meta name="twitter:description" content="RoiInnovates is the innovation portfolio of Roy Canseco: SciHigh Lite LMS, CARS-SSR and ArubaCTRL, documented with system-verified evidence and clearly labelled owner-reported claims.">
+<meta name="twitter:image" content="https://example.invalid/assets/og/roiinnovates-og.png">
+<meta name="twitter:image:alt" content="RoiInnovates brand card: the name RoiInnovates, the line Practical Digital Innovation for Education, and the message Build for people. Engineer for the long run.">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header" data-od-id="site-header">
+  <div class="site-header__bar shell">
+    <a class="wordmark" href="" data-od-id="wordmark">RoiInnovates</a>
+    <input type="checkbox" id="nav-toggle" class="nav-toggle">
+    <label class="nav-toggle__label" for="nav-toggle">Menu</label>
+    <nav class="site-nav" aria-label="Primary" data-od-id="nav-primary">
+      <ul class="site-nav__list">
+        <li><a href="" aria-current="page">Home</a></li>
+        <li><a href="projects/scihigh-lite-lms/">SciHigh Lite</a></li>
+        <li><a href="projects/cars-ssr/">CARS-SSR</a></li>
+        <li><a href="projects/arubactrl/">ArubaCTRL</a></li>
+        <li><a href="about/">About</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- 1. Opening / hero -->
+  <section class="opening" data-od-id="hero" aria-labelledby="hero-title">
+    <div class="shell opening__grid">
+      <div class="opening__main">
+        <p class="caps">Innovation portfolio</p>
+        <h1 class="opening__title" id="hero-title">
+          <span>Build for people.</span>
+          <span>Engineer for the long run.</span>
+        </h1>
+        <p class="lede opening__lede">Practical software for schools: assessment, screening, and network tools designed for the people who depend on them.</p>
+        <p class="opening__actions">
+          <a class="btn btn--primary" href="#work" data-od-id="cta-read-case-studies">Read the case studies</a>
+          <a class="text-link" href="about/">About the practice</a>
+        </p>
+      </div>
+
+      <dl class="record" data-od-id="hero-record">
+        <div class="record__row">
+          <dt>Focus</dt>
+          <dd>Software for education</dd>
+        </div>
+        <div class="record__row">
+          <dt>Practice</dt>
+          <dd>One practitioner, built inside a school</dd>
+        </div>
+        <div class="record__row">
+          <dt>Case studies</dt>
+          <dd>SciHigh Lite LMS, CARS-SSR, ArubaCTRL</dd>
+        </div>
+        <div class="record__row">
+          <dt>Evidence</dt>
+          <dd>13 approved application screenshots</dd>
+        </div>
+        <div class="record__row">
+          <dt>Claims policy</dt>
+          <dd>System-verified and owner-reported kept separate</dd>
+        </div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- 2. Engineering philosophy -->
+  <section class="band" data-od-id="philosophy" aria-label="Engineering philosophy">
+    <div class="shell">
+      <p class="caps band__head">Engineering philosophy</p>
+      <blockquote class="pull-quote">
+        <p>Software should be simple and sturdy. Technology should be stable and maintainable. Every feature earns its place through practical value.</p>
+      </blockquote>
+      <ul class="principles">
+        <li class="principle">
+          <span class="principle__name">Simple and sturdy</span>
+          <span class="principle__text">Small, readable systems that keep working when the timetable, the network, or the room changes.</span>
+        </li>
+        <li class="principle">
+          <span class="principle__name">Stable and maintainable</span>
+          <span class="principle__text">Server-rendered pages, plain data models, and changes one person can still read a year later.</span>
+        </li>
+        <li class="principle">
+          <span class="principle__name">Earns its place</span>
+          <span class="principle__text">A feature stays only if it removes real work for a teacher, a student, or an operator.</span>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 3. Selected work -->
+  <section class="section section--ruled" id="work" data-od-id="selected-work" aria-labelledby="work-title">
+    <div class="shell">
+      <div class="section-head">
+        <h2 id="work-title">Selected work</h2>
+        <p class="section-head__lede">Three systems built for school work, each documented with its own evidence.</p>
+      </div>
+
+      <div class="projects">
+
+        <article class="project project--feature" data-od-id="project-scihigh">
+          <div class="project__body">
+            <p class="project__type">Learning management system</p>
+            <h3 class="project__title"><a href="projects/scihigh-lite-lms/">SciHigh Lite LMS</a></h3>
+            <p class="project__desc">Browser-based programming assessment: students run automated tests on their own Python and JavaScript work, and teachers grade, give feedback, and close the term in one gradebook.</p>
+            <p class="project__meta">Node, Express, PostgreSQL. In-browser test runs, teacher gradebook, class analytics.</p>
+            <a class="project__link" href="projects/scihigh-lite-lms/">Read the SciHigh Lite case study</a>
+          </div>
+          <figure class="figure" data-od-id="evidence-scihigh-teaser">
+            <div class="figure__frame">
+              <img src="assets/screenshots/kupp/scihigh-lite-lms-02-python-activity-student-1440x1000.png"
+                   width="1425" height="1052" loading="lazy"
+                   alt="SciHigh Lite Python activity: task instructions on the left, a code editor with Run Tests controls on the right, and console output below showing five tests run with no failures.">
+            </div>
+            <figcaption class="figure__caption">
+              <span class="figure__desc">Python activity with an in-browser test run: instructions, editor, console output.</span>
+              <span class="figure__note">Approved redacted derivative; the account chip in the header is blurred.</span>
+            </figcaption>
+          </figure>
+        </article>
+
+        <div class="projects--compact">
+
+          <article class="project project--compact" data-od-id="project-cars">
+            <figure class="figure figure--grid" data-od-id="evidence-cars-teaser">
+              <div class="figure__frame">
+                <img src="assets/screenshots/cars/cars-ssr-03-counselor-dashboard-counselor-1440x1000.png"
+                     width="1425" height="1425" loading="lazy"
+                     alt="CARS-SSR counselor dashboard in demo mode: a yellow demo-environment banner, four summary metric cards, a risk-level distribution chart, a risk-by-grade-band table, and a filterable student roster.">
+              </div>
+              <figcaption class="figure__caption">
+                <span class="figure__desc">Counselor dashboard: metric cards, risk distribution, grade-band table, roster.</span>
+                <span class="figure__note">Demo environment — synthetic data (San Isidro Integrated School is fictitious). Risk figures are demo-dataset outputs of a screening instrument; not diagnosis, not the school's actual screening counts.</span>
+              </figcaption>
+            </figure>
+            <div class="project__body">
+              <p class="project__type">Screening and guidance support</p>
+              <h3 class="project__title"><a href="projects/cars-ssr/">CARS-SSR</a></h3>
+              <p class="project__desc">Structured digital screening with bilingual assessments and prescribed scoring rules, turned into guidance workflows for advisers and counsellors, with records organised by role and school year.</p>
+              <p class="project__meta">Node, Express, PostgreSQL. Role-based views for advisers, counsellors, and managers.</p>
+              <a class="project__link" href="projects/cars-ssr/">Read the CARS-SSR case study</a>
+            </div>
+          </article>
+
+          <article class="project project--compact" data-od-id="project-arubactrl">
+            <figure class="figure figure--grid" data-od-id="evidence-arubactrl-teaser">
+              <div class="figure__frame">
+                <img src="assets/screenshots/arubactrl/arubactrl-01-dashboard-operator-1440x1000.png"
+                     width="1425" height="1010" loading="lazy"
+                     alt="ArubaCTRL operations dashboard: fleet overview metric cards showing nineteen switches online, a recent-audits list, and a health distribution gauge, with a classroom safe-mock status banner.">
+              </div>
+              <figcaption class="figure__caption">
+                <span class="figure__desc">Operations dashboard: fleet overview, recent audits, health distribution.</span>
+                <span class="figure__note">Approved redacted derivative; user name and audit entries blurred. Safe mock active, no live SSH.</span>
+              </figcaption>
+            </figure>
+            <div class="project__body">
+              <p class="project__type">School network operations</p>
+              <h3 class="project__title"><a href="projects/arubactrl/">ArubaCTRL</a></h3>
+              <p class="project__desc">Command-line discovery and LLDP neighbour data turned into a practical network map, with switch inventory and health monitoring in one role-based console built for classroom use.</p>
+              <p class="project__meta">Node, SQLite. Safe mock keeps practice work away from live devices.</p>
+              <a class="project__link" href="projects/arubactrl/">Read the ArubaCTRL case study</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Evidence and outcomes -->
+  <section class="section section--sunk" id="evidence" data-od-id="evidence-outcomes" aria-labelledby="evidence-title">
+    <div class="shell">
+      <div class="section-head">
+        <h2 id="evidence-title">Evidence and outcomes</h2>
+        <p class="section-head__lede">Every figure on this site is labelled. System-verified statistics come from capture logs and audits; owner-reported statements are mine and are not independently audited.</p>
+      </div>
+
+      <div class="evidence-grid">
+
+        <div class="evidence-grid__stats">
+          <div class="stats" data-od-id="stats-home">
+
+            <section class="stat-panel stat-panel--verified" data-od-id="stat-panel-verified">
+              <h3 class="stat-panel__head">
+                <span class="chip chip--verified">System-verified</span>
+                <span class="stat-panel__hint">From capture logs and audits</span>
+              </h3>
+              <dl class="stat">
+                <dt class="stat__term">Python activity test run</dt>
+                <dd class="stat__value">5 / 5</dd>
+                <dd class="stat__source">Captured run: automated checks passed in the browser, no submission created.</dd>
+              </dl>
+              <dl class="stat">
+                <dt class="stat__term">JavaScript activity test run</dt>
+                <dd class="stat__value">3 / 3</dd>
+                <dd class="stat__source">Captured run: Evaluate Function test runner, all checks passed.</dd>
+              </dl>
+              <dl class="stat">
+                <dt class="stat__term">Switches in the captured inventory</dt>
+                <dd class="stat__value">19</dd>
+                <dd class="stat__source">Managed switches listed in the ArubaCTRL inventory and dashboard views.</dd>
+              </dl>
+              <dl class="stat">
+                <dt class="stat__term">Inventory entries with a saved diagram</dt>
+                <dd class="stat__value">11 / 19</dd>
+                <dd class="stat__source">Coverage shown in the captured campus-map view; the rest are listed as missing.</dd>
+              </dl>
+            </section>
+
+            <section class="stat-panel stat-panel--reported" data-od-id="stat-panel-reported">
+              <h3 class="stat-panel__head">
+                <span class="chip chip--reported">Owner-reported</span>
+                <span class="stat-panel__hint">Supplied by the owner, not independently audited</span>
+              </h3>
+              <dl class="stat">
+                <dt class="stat__term">Infrastructure cost</dt>
+                <dd class="stat__claim">Reduced for school assessment work.</dd>
+                <dd class="stat__source">Owner-reported; figure to be supplied by the owner.</dd>
+              </dl>
+              <dl class="stat">
+                <dt class="stat__term">Assessment turnaround</dt>
+                <dd class="stat__claim">Reduced for graded programming work.</dd>
+                <dd class="stat__source">Owner-reported; figure to be supplied by the owner.</dd>
+              </dl>
+              <dl class="stat">
+                <dt class="stat__term">Separate visualization licence</dt>
+                <dd class="stat__claim">Not required for the mapping work ArubaCTRL does.</dd>
+                <dd class="stat__source">Owner-reported. ArubaCTRL is practical mapping, not a replacement for a commercial network management platform.</dd>
+              </dl>
+            </section>
+
+          </div>
+        </div>
+
+        <figure class="figure figure--tall evidence-grid__figure" id="evidence-topology" data-od-id="evidence-topology">
+          <div class="figure__frame">
+            <img src="assets/screenshots/arubactrl/arubactrl-03-campus-map-admin-1440x1000.png"
+                 width="1168" height="1558" loading="lazy"
+                 alt="ArubaCTRL campus map page: coverage metrics above a merged LLDP topology diagram where one managed switch connects to two uplinks and a floor access point, with a legend for managed, unresolved and external nodes.">
+          </div>
+          <figcaption class="figure__caption">
+            <span class="figure__desc">Merged LLDP diagram: one edge switch, its uplinks and a floor access point. Partial dorm topology, not the whole campus.</span>
+            <span class="figure__note">Approved as-is and unredacted by owner decision. ArubaCTRL converts command-line discovery and LLDP output into practical mapping without a separate paid visualization package; it does not replace a commercial network management platform.</span>
+            <a class="figure__zoom" href="assets/screenshots/arubactrl/arubactrl-03-campus-map-admin-1440x1000.png" data-od-id="zoom-open-topology">Enlarge</a>
+          </figcaption>
+        </figure>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Owner introduction -->
+  <section class="section section--ruled" data-od-id="owner-intro" aria-labelledby="owner-title">
+    <div class="shell">
+      <div class="section-head">
+        <h2 id="owner-title">The practice behind the work</h2>
+      </div>
+      <div class="owner-block__body">
+        <p>RoiInnovates is the working record of one practitioner: Roy Canseco, a computer science teacher who designs and builds software inside a school. The work starts from the workflow, not the technology, and the person who built it stays with it after launch.</p>
+        <p>The three case studies share one discipline: constraints stated up front, evidence kept separate from claims, and scope written plainly, including what each system does not do.</p>
+        <p><a class="text-link" href="about/">More about the approach</a></p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer" data-od-id="site-footer">
+  <div class="shell">
+    <div class="site-footer__grid">
+      <div>
+        <a class="wordmark wordmark--dark" href="">RoiInnovates</a>
+        <div class="site-footer__mark" aria-hidden="true"></div>
+        <p class="site-footer__tagline">Practical Digital Innovation for Education.</p>
+      </div>
+      <div>
+        <p class="site-footer__title">Case studies</p>
+        <ul class="site-footer__list">
+          <li><a href="projects/scihigh-lite-lms/">SciHigh Lite LMS</a></li>
+          <li><a href="projects/cars-ssr/">CARS-SSR</a></li>
+          <li><a href="projects/arubactrl/">ArubaCTRL</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="site-footer__title">Site</p>
+        <ul class="site-footer__list">
+          <li><a href="">Home</a></li>
+          <li><a href="about/">About</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="site-footer__policy">Evidence policy: statistics are labelled system-verified or owner-reported, screenshots are approved application evidence shown with their required captions, and demo data is never presented as school data.</p>
+    <p class="site-footer__legal">© 2026 RoiInnovates.</p>
+  </div>
+</footer>
+
+
+  <!-- Screenshot lightbox: native <dialog> + a few lines of vanilla JS.
+       With JS disabled this element never opens and the Enlarge links above
+       stay plain direct-image links. -->
+  <dialog class="lightbox" id="lightbox" aria-labelledby="lightbox-caption">
+    <div class="lightbox__bar">
+      <button type="button" class="lightbox__btn" id="lightbox-prev" aria-label="Previous screenshot">&#8249;</button>
+      <button type="button" class="lightbox__btn" id="lightbox-next" aria-label="Next screenshot">&#8250;</button>
+      <button type="button" class="lightbox__close" id="lightbox-close">Close</button>
+    </div>
+    <img class="lightbox__img" id="lightbox-img" alt="">
+    <!-- populated at runtime from the clicked Enlarge link; no src until then -->
+    <p class="lightbox__caption" id="lightbox-caption" aria-live="polite"></p>
+  </dialog>
+
+  <script src="js/lightbox.js" defer></script></script>
+</body>
+</html>

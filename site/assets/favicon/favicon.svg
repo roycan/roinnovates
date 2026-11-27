@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64"
+     role="img" aria-label="RoiInnovates mark">
+  <title>RoiInnovates</title>
+
+  <!-- Warm paper ground -->
+  <rect width="64" height="64" fill="#F7F5EF"/>
+
+  <!-- Ink: two books / pages meeting on a shared spine.
+       Reads as an open R at large sizes, as a solid distinct silhouette at 16px. -->
+  <path fill="#17405F" fill-rule="evenodd" d="
+    M20 14
+    H40
+    A12 12 0 0 1 40 38
+    H33
+    L44 50
+    H35.5
+    L25.5 38.8
+    A3.6 3.6 0 0 1 20 36
+    Z
+    M28 22
+    A4 4 0 0 0 28 30
+    H40
+    V22
+    Z"/>
+
+  <!-- Teal spine: the binding line where the two pages meet -->
+  <rect x="21.6" y="16" width="4" height="30" fill="#0D6B61"/>
+
+  <!-- Gold bar: the wordmark rule, carried into the mark -->
+  <rect x="20" y="50.4" width="24" height="3.4" fill="#C6A24A"/>
+</svg>
